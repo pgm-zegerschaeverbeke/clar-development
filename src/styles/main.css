@@ -1,0 +1,61 @@
+@import url("./base/_reset.css");
+@import url("./base/_fonts.css");
+@import url("./base/_typography.css");
+@import url("./base/_accessibility.css");
+
+@import url("./abstracts/_variables.css");
+
+@import url("./components/_mouse.css");
+@import url("./components/_link.css");
+@import url("./components/_quote.css");
+@import url("./components/_content-block.css");
+@import url("./components/_grid.css");
+@import url("./components/_media-content.css");
+@import url("./components/_profile-hover.css");
+
+@import url("./layouts/_hero.css");
+@import url("./layouts/_section.css");
+@import url("./layouts/_footer.css");
+@import url("./layouts/_profile.css");
+@import url("./layouts/_loader.css");
+@import url("./layouts/_wrapper.css");
+
+
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  position: relative;
+}
+
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+
+  &.container--padded {
+    padding-inline: var(--spacing-base);
+
+    @media(min-width: 768px) {
+    padding-inline: var(--spacing-4xl);
+    }
+  }
+
+  &.container--gapped {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+
+    @media (min-width: 768px) {
+    gap: var(--spacing-5xl-plus);
+    }
+  }
+}

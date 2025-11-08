@@ -1,0 +1,23 @@
+{
+  "name": "clar-development-pgm-zegerschaeverbeke",
+  "version": "1.0.0",
+  "description": "Eindopdracht van de cursus Web Development 4 aan de Arteveldehogeschool. Remake Clar website.",
+  "main": "index.js",
+  "scripts": {
+    "watch": "mix watch",
+    "build": "mix--production"
+  },
+  "keywords": [],
+  "author": "Zeger Schaeverbeke",
+  "license": "MIT",
+  "devDependencies": {
+    "browser-sync": "^2.29.3",
+    "browser-sync-webpack-plugin": "^2.3.0",
+    "laravel-mix": "^6.0.49"
+  },
+  "dependencies": {
+    "@lottiefiles/dotlottie-web": "^0.44.0",
+    "gsap": "^3.13.0",
+    "split-text-js": "^1.0.3"
+  }
+}

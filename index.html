@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clar Development - Strategy and Communication</title>
+    <link rel="stylesheet" href="build/main.css">
+</head>
+
+<body>
+    <div class="mouse-container" aria-hidden="true" data-animation='mouse'>
+        <div class="mouse-container__ball" data-animation-child='mouse-ball'></div>
+    </div>
+    <div class="loader" data-animation="loader">
+        <div class="loader__inner">
+            <span class="loader__text" data-animation-child="logo">CL</span>
+        </div>
+    </div>
+
+    <main class="wrapper">
+        <section class="hero" data-animation="top-to-bottom" data-color-target="hero-section" data-bg-color="#f8f6f1" data-text-color="#082b9d">
+            <div class="container hero__container">
+                <aside>
+                    <span data-animation-child="top-to-bottom-element" class="display">Clar</span>
+                </aside>
+                <div class="hero__content">
+                    <header class="hero__header">
+                        <a href="/" aria-label="Clar homepage" class="link">
+                            <span class="link__text link__text--big">cl</span>
+                            <span class="link__text link__text--small ">Strategy and Communication</span>
+                        </a>
+                        <h1 class="title title--light hero__title" data-animation="title"
+                            data-animation-loader="loader-title">
+                            <span class="title__text">
+                                <span class="title__text-inner" data-animation-child="title">Transform</span>
+                            </span>
+                            <span class="title__text title__text--italic title__text--right">
+                                <span class="title__text-inner" data-animation-child="title">your idea</span>
+                            </span>
+                            <span class="title__text">
+                                <span class="title__text-inner" data-animation-child="title">into a brand</span>
+                            </span>
+                        </h1>
+                    </header>
+                    <div>
+                        <section class="grid hero__vision">
+                            <span class="hero__slogan" data-animation="text">Find your voice in the chaos</span>
+                            <div class="content-block content-block--right content-block--constrained"
+                                data-animation="text">
+                                <h3 class="subtitle subtitle--blue subtitle--padding">
+                                    Our vision
+                                </h3>
+                                <p>
+                                    Companies and brands have never been so visible and exposed. In order to exist in
+                                    front
+                                    of their
+                                    audience, they produce and share massive amounts of content, on a variety of
+                                    communication channels,
+                                    with the risk that the image promoted by the brand is no longer in line with the
+                                    image
+                                    perceived by
+                                    the audience, and that the slightest step out of line has a lasting impact on their
+                                    reputation. The
+                                    words and images they share must reflect their vision, their commitments and their
+                                    values.
+                                </p>
+                            </div>
+                        </section>
+                        <div class="hero__quotes-wrapper">
+                            <section class="hero__quotes" aria-label="Client testimonials" data-animation="horizontal-scroll">
+                                <h3 class="sr-only">Client testimonials</h3>
+                                <article class="quote" data-animation-trigger="quote" data-bg-color="#a2543d" data-text-color="#f7d1ba">
+                                    <blockquote class="quote__text">
+                                        “Clar is an inspired and inspiring sparring partner that pushes us to think
+                                        creatively
+                                        and
+                                        boldly, all while remaining pragmatic!”
+                                    </blockquote>
+                                    <span class="quote__author">
+                                        Brut.
+                                    </span>
+                                </article>
+                                <article class="quote" data-animation-trigger="quote" data-bg-color="#975e1a" data-text-color="#e7b46c">
+                                    <blockquote class="quote__text">
+                                        “The sales team has been revitalised thanks to the repositioning and modernization
+                                        they
+                                        brought
+                                        to the 8 seasons of the series.”
+                                    </blockquote>
+                                    <span class="quote__author">
+                                        Studiocanal
+                                    </span>
+                                </article>
+                                <article class="quote" data-animation-trigger="quote" data-bg-color="#43503f" data-text-color="#679678">
+                                    <blockquote class="quote__text">
+                                        “Their accurate analysis and their deep editorial sensibility allow them to create
+                                        concrete and
+                                        exciting brand and content strategies.”
+                                    </blockquote>
+                                    <span class="quote__author">
+                                        Vice TV France
+                                    </span>
+                                </article>
+                                <article class="quote" data-animation-trigger="quote" data-bg-color="#44598b" data-text-color="#8aaeca">
+                                    <blockquote class="quote__text">
+                                        “In several hyper-structured and efficient workshops, CLAR was able to do more for
+                                        our
+                                        brand
+                                        than we could have done after months with a dedicated team.
+                                    </blockquote>
+                                    <span class="quote__author">
+                                        Jow
+                                    </span>
+                                </article>
+                                <article class="quote" data-animation-trigger="quote" data-bg-color="#622e3d" data-text-color="#ce8b9f">
+                                    <blockquote class="quote__text">
+                                        “CLAR proposes strong, daring directions, without ever losing sight of strategic
+                                        objectives.
+                                        Each project takes the brand into a new dimension.”
+                                    </blockquote>
+                                    <span class="quote__author">
+                                        Roland-Garros
+                                    </span>
+                                </article>
+                                <article class="quote" data-animation-trigger="quote" data-bg-color="#99451c" data-text-color="#d37e55">
+                                    <blockquote class="quote__text">
+                                        “CLAR brings us truly modern insights, carried by an inspiring red thread and
+                                        illustrated with
+                                        strong, sharp content.”
+                                    </blockquote>
+                                    <span class="quote__author">
+                                        France Télévisions
+                                    </span>
+                                </article>
+                            </section>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--primary">
+            <div class="container container--padded container--gapped">
+                <header>
+                    <h2 class="title" data-animation="title">
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">We are</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">a new generation</span>
+                        </span>
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">communication</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">agency</span>
+                        </span>
+                    </h2>
+                </header>
+
+                <div class="media-content" data-animation="text">
+                    <figure class="media-content__lottie" data-animation="lottie-parallax">
+                        <canvas data-lottie-source="dots.lottie" class="media-content__canvas"
+                            data-animation-child="lottie-parallax"></canvas>
+                    </figure>
+                    <div class="media-content__body">
+                        <article class="content-block content-block--constrained content-block--padded"
+                            data-animation="text">
+                            <h3 class="subtitle subtitle--off-white subtitle--padding">our promise</h3>
+                            <p>
+                                Companies are no longer passive actors of change, they must anticipate it and even
+                                inspire it, both in form and in content. To meet the new demands of the public and the
+                                times,
+                                brands and companies must necessarily assume a cultural and societal role. They must
+                                think,
+                                speak and create like real media, with a modern, singular and inspiring point of view,
+                                capable
+                                of generating desirability and commitment.
+                            </p>
+                        </article>
+                        <article class="content-block content-block--constrained content-block--padded"
+                            data-animation="text">
+                            <h3 class="subtitle subtitle--off-white subtitle--padding">Our DNA</h3>
+                            <p>
+                                CLAR’s media DNA is a unique asset to understand global and social challenges, integrate
+                                them into the strategies developed for each client, and translate them into content with
+                                real impact.
+                            </p>
+                        </article>
+                        <article class="content-block content-block--padded" data-animation="text">
+                            <h3 class="subtitle subtitle--off-white subtitle--padding">Our expertises</h3>
+                            <ul>
+                                <li>Brand identity and storytelling</li>
+                                <li>Brand platform and expression system</li>
+                                <li>Trend books and content creation</li>
+                                <li>Strategic communication plan</li>
+                                <li>Risk prevention and crisis communication</li>
+                                <li>Media training for spokespersons</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--secondary">
+            <div class="container container--padded container--gapped">
+                <header>
+                    <h2 class="title" data-animation="title">
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">A multitalented</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">agency for</span>
+                        </span>
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">a total control</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">of your image</span>
+                        </span>
+                    </h2>
+                </header>
+
+                <div class="media-content media-content--between">
+                    <div class="media-content__body">
+                        <article class="content-block content-block--constrained" data-animation="text">
+                            <h3 class="subtitle subtitle--green subtitle--padding">Our team</h3>
+                            <p>
+                                CLAR combines strategists, communicators, analysts and designers from major media,
+                                communication and creative agencies in a single agency. Complementary expertise allows
+                                CLAR to offer its clients a wide range of perspectives on sectors and issues.
+                            </p>
+                        </article>
+                    </div>
+                    <figure class="media-content__figure">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395 395" fill="none"
+                            data-animation="circles">
+                            <circle cx="197.5" cy="197.5" r="196" data-svg-origin="197.5 393.5" />
+                            <circle cx="197.5" cy="263.5" r="130" data-svg-origin="197.5 393.5"
+                                style="transform-origin:0 0;opacity:1" />
+                            <circle cx="197.5" cy="307.5" r="86" data-svg-origin="197.5 393.5"
+                                style="transform-origin:0 0;opacity:1" />
+                            <circle cx="197.5" cy="336.5" r="57" data-svg-origin="197.50000381469727 393.50000762939453"
+                                style="transform-origin:0 0;opacity:1" />
+                        </svg>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--tertiary">
+            <div class="container container--padded">
+                <article class="profile" data-animation="profile-hover" data-profile-image="assets/images/christel.jpg">
+                    <h3 class="subtitle">Founder</h3>
+                    <h2 class="title" data-animation="title" data-animation-child="profile-title">
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">Christel</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">Dagher Hayeck</span>
+                        </span>
+                    </h2>
+                </article>
+                <article class="profile" data-animation="profile-hover" data-profile-image="assets/images/phillipa.jpg">
+                    <h3 class="subtitle">Co-founder</h3>
+                    <h2 class="title" data-animation="title" data-animation-child="profile-title">
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">Phillipa</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">Poulain-Juthiaud</span>
+                        </span>
+                    </h2>
+                </article>
+                <article class="profile" data-animation="profile-hover" data-profile-image="assets/images/geraldine.jpg">
+                    <h3 class="subtitle">Creative designer</h3>
+                    <h2 class="title" data-animation="title" data-animation-child="profile-title">
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">Geraldine</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">Hantson</span>
+                        </span>
+                    </h2>
+                </article>
+                <article class="profile" data-animation="profile-hover" data-profile-image="assets/images/chiara.jpg">
+                    <h3 class="subtitle">Creative designer</h3>
+                    <h2 class="title" data-animation="title" data-animation-child="profile-title">
+                        <span class="title__text">
+                            <span class="title__text-inner" data-animation-child="title">Chiara</span>
+                        </span>
+                        <span class="title__text title__text--italic title__text--right">
+                            <span class="title__text-inner" data-animation-child="title">Martin Durand</span>
+                        </span>
+                    </h2>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <a class="footer__wrapper">
+            <span class="footer__title">Do you like what you see?</span>
+            <div class="footer__cta-wrapper">
+                <button class="footer__cta" href="#mail:to">
+                    contact
+                </button>
+
+            </div>
+
+        </a>
+    </footer>
+
+    <script type="module" src="build/main.js"></script>
+</body>
+
+</html>

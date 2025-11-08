@@ -1,0 +1,19 @@
+.quote {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4xl);
+  font-size: var(--font-body);
+
+  @media (min-width: 768px) {
+    font-size: var(--font-base);
+  }
+
+  & .quote__text {
+    text-transform: uppercase;
+  }
+
+  & .quote__author {
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+}

@@ -1,0 +1,29 @@
+.link {
+  text-decoration: none;
+  color: inherit;
+  font-size: var(--font-list);
+  display: flex;
+  align-items: flex-start;
+  padding-top: var(--spacing-base);
+  line-height: 1;
+  gap: var(--spacing-lg);
+  align-self: flex-end;
+
+  &.link--hero {
+    text-align: left;
+  }
+  & .link__text {
+    text-transform: uppercase;
+
+    &.link__text--big {
+      font-size: var(--font-title-min);
+      font-family: var(--font-serif-light);
+      text-transform: lowercase;
+    }
+
+    &.link__text--small {
+      text-transform: uppercase;
+      padding-top: var(--spacing-xl);
+    }
+  }
+}

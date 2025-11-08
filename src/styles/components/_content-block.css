@@ -1,0 +1,32 @@
+.content-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  font-weight: 300;
+  line-height: 1.4;
+  width: 100%;
+  text-transform: uppercase;
+
+  &.content-block--right {
+    grid-column: 1 / -1;
+
+    @media (min-width: 768px) {
+      grid-column: 2 / 3;
+    }
+  }
+
+  &.content-block--left {
+    grid-column: span 1 / 2;
+  }
+
+  &.content-block--constrained {
+    max-width: var(--content-block-width);
+  }
+
+  &.content-block--padded {
+    padding-bottom: var(--spacing-2xl);
+    @media (min-width: 768px) {
+      padding-bottom: var(--spacing-5xl-plus);
+    }
+  }
+}

@@ -1,0 +1,86 @@
+:root {
+  --off-white: #f8f6f1;
+  --dark: #1b1b1b;
+  --blue: #082b9d;
+  --green-dark: #0d4135;
+  --green-light: #8acdb8;
+  --brown: #a2543d;
+  --yellow: #f4b63e;
+  --peach: #f7d1ba;
+  --white: #ffffff;
+
+
+--surface-hero: var(--off-white);
+--surface-dna: var(--blue);
+--surface-team-intro: var(--green-dark);
+--surface-team: var(--brown);
+--surface-footer: var(--yellow);
+
+--text-hero: var(--blue);
+--text-dna: var(--off-white);
+--text-team-intro: var(--green-light);
+--text-team: var(--peach);
+--text-footer: var(--dark);
+
+  --2xs: 1rem;
+  --xs: 1.35rem;
+  --sm: 1.6rem;
+  --base: 2.2rem;
+  --md: 2.25rem;
+  --lg: 2.5rem;
+  --xl: 6.9rem;
+  --2xl: 10.3rem;
+  --3xl: 14.5rem;
+  --4xl: 18rem;
+  --font-2xs: var(--2xs);
+  
+  --font-list: var(--xs);
+  --font-body: var(--sm);
+  --font-base: var(--base);
+
+  --font-title-mobile: var(--lg);
+  --font-title-min: var(--xl);
+  --font-title-max: var(--2xl);
+  --font-title: clamp(
+    var(--font-title-min),
+    var(--font-title-max),
+    var(--font-title-max)
+  );
+
+  --font-display-min: var(--3xl);
+  --font-display-max: var(--4xl);
+  --font-display: clamp(
+    var(--font-display-min),
+    var(--font-display-max),
+    var(--font-display-max)
+  );
+
+  --font-serif-light: "Canela Light Trial", serif;
+  --font-serif: "Canela Regular Trial", serif;
+  --font-sans: "Akzidenz-Grotesk BQ", sans-serif;
+
+  --spacing-2xs: 0.25rem;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.9rem;
+  --spacing-base: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 1.7rem;
+  --spacing-xl: 2rem;
+  --spacing-xl-plus: 3rem;
+  --spacing-2xl: 4rem;
+  --spacing-3xl: 6rem;
+  --spacing-4xl: 7rem;
+  --spacing-5xl: 8rem;
+  --spacing-5xl-plus: 9rem;
+  --spacing-6xl: 12rem;
+  --spacing-7xl: 16rem; 
+  --color-quote-bg: #99451c;
+
+  --mouse-dimension: var(--spacing-xl-plus);
+  
+  --container-width: 111rem;
+
+  --quote-width: 26rem;
+
+  --content-block-width: 34rem;
+}

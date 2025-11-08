@@ -1,0 +1,7 @@
+.profile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);;
+  padding-block: var(--spacing-xl-plus);
+  border-bottom: 2px solid var(--text-team);
+}

@@ -1,0 +1,41 @@
+.media-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    gap: 0;
+  }
+
+  &.media-content--between {
+    justify-content: space-between;
+  }
+
+  & .media-content__lottie {
+    padding-top: var(--spacing-xl);
+  }
+
+  & .media-content__canvas {
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: auto;
+    min-width: 15rem;
+
+    @media(min-width: 768px) {
+      min-width: 32rem;
+    }
+  }
+
+  & .media-content__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+  }
+
+  & .media-content__figure {
+    flex: 1;
+    width: 100%;
+    max-width: 50rem;
+  }
+}

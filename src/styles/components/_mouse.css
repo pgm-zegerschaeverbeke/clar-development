@@ -1,0 +1,22 @@
+.mouse-container {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  mix-blend-mode: difference;
+
+  & .mouse-container__ball {
+    position: absolute;
+    left: calc((var(--mouse-dimension) / 2) * -1);
+    top: calc((var(--mouse-dimension) / 2) * -1);
+    width: var(--mouse-dimension);
+    aspect-ratio: 1;
+    background-color: #f0ce65;
+    border-radius: var(--mouse-dimension);
+    opacity: 0.9;
+    scale: 0;
+  }
+
+  @media screen and (pointer: coarse) {
+    display: none;
+  }
+}

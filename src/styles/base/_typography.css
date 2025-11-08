@@ -1,0 +1,86 @@
+body {
+  font-family: var(--font-sans);
+  font-size: var(--font-body);
+
+  @media (min-width: 768px) {
+    font-size: var(--font-base);
+  }
+}
+
+.title {
+  font-size: var(--font-base);
+  font-family: var(--font-serif-light);
+  text-transform: uppercase;
+  font-weight: 500;
+
+  &.title--light {
+    font-family: var(--font-serif-light);
+    font-weight: 300;
+  }
+  & .title__text {
+    display: block;
+    line-height: 1;
+    overflow: hidden;
+    position: relative;
+    & .title__text-inner {
+      display: block;
+      transform: translateY(120%) rotate(5deg);
+    }
+
+    &.title__text--right {
+      text-align: right;
+    }
+
+    &.title__text--italic {
+      font-style: italic;
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    font-size: var(--font-title);
+  }
+}
+
+.subtitle {
+  font-size: var(--font-2xs);
+  font-weight: 300;
+  text-transform: uppercase;
+
+  @media (min-width: 768px) {
+    font-size: var(--font-list);
+  }
+
+  &.subtitle--padding {
+    padding-bottom: var(--spacing-sm);
+  }
+
+  &.subtitle--blue {
+    border-bottom: 3px solid var(--blue);
+  }
+  &.subtitle--off-white {
+    border-bottom: 3px solid var(--text-dna);
+  }
+  &.subtitle--peach {
+    border-bottom: 3px solid var(--text-team);
+  }
+  &.subtitle--green {
+    border-bottom: 3px solid var(--text-team-intro);
+  }
+}
+
+.display {
+  font-size: var(--font-display);
+  font-family: var(--font-serif-light);
+  font-weight: 300;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  text-transform: uppercase;
+  letter-spacing: var(--spacing-xs);
+  line-height: 1;
+  text-align: end;
+
+  @media screen and (max-width: 768px) {
+    font-size: var(--font-lg);
+  }
+}

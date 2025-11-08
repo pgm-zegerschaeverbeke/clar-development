@@ -1,0 +1,18 @@
+.section {
+  padding-block: var(--spacing-5xl);
+
+
+  &.section--primary {
+    background-color: var(--surface-dna);
+    color: var(--text-dna);
+  }
+  &.section--secondary {
+    background-color: var(--surface-team-intro);
+    color: var(--text-team-intro);
+  }
+  &.section--tertiary {
+    background-color: var(--surface-team);
+    color: var(--text-team);
+  }
+
+}
